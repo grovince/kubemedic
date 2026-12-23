@@ -83,7 +83,7 @@ API Group, 필드 스키마 및 유효성 검증 규칙은 구현 단계에서 �
 | 패키징 | Helm | 배포 패키지 구성 (예정) |
 | 알림 | Slack Webhook | 장애 및 복구 결과 알림 (예정) |
 
-로컬 개발 환경으로 kind를 선택한 이유는 실제 Kubernetes 컴포넌트를 컨테이너 기반 노드에서 실행하면서 클러스터 재생성 및 CI 테스트를 쉽게 수행할 수 있기 때문입니다. 단, 실제 운영 인프라 검증을 대체하지는 않습니다.
+로컬 개발 환경으로 kind를 선택한 이유는 실제 Kubernetes 컴포넌트를 컨테이너 기반 노드에서 실행하면서 클러스터 재생성 및 CI 테스트를 쉽게 수행할 수 있기 때문입니다. 개발 클러스터는 컨트롤 플레인 1개와 워커 2개로 구성합니다. 단, 실제 운영 인프라 검증을 대체하지는 않습니다.
 
 ## 8. 개발 환경 구성
 
@@ -103,7 +103,8 @@ macOS에서 Homebrew가 설치되어 있고 Docker가 실행 중인 상태에서
 
 ```bash
 brew install kind kubectl
-kind create cluster --name kubemedic
+kubectl config current-context
+kind create cluster --name kubemedic --config kind-config.yaml
 kubectl --context kind-kubemedic get nodes
 kubectl --context kind-kubemedic get pods -n kube-system
 ```
