@@ -175,26 +175,3 @@ kubemedic/
 ├── AGENTS.md            # AI 코딩 Agent 프로젝트 지침
 └── README.md
 ```
-
-최종 구조는 Kubebuilder가 생성하는 기본 구조를 따르며 기능 개발에 따라 확장합니다. 위 디렉터리는 모두 현재 존재하는 것으로 가정하지 않습니다.
-
-## 12. 프로젝트 문서
-
-| 문서 | 내용 |
-| --- | --- |
-| `docs/architecture.md` | 시스템 아키텍처 및 상세 설계 |
-| `docs/roadmap.md` | 개발 로드맵 및 작업 계획 |
-| `docs/progress.md` | 작업 진행 현황 |
-| `docs/troubleshooting.md` | 장애 및 해결 기록 |
-| `docs/test-scenarios.md` | 장애 재현 및 테스트 시나리오 |
-| `docs/benchmark.md` | 성능 측정 방법 및 결과 |
-| `docs/adr/` | 기술적 의사결정 기록 |
-
-각 문서는 프로젝트 진행에 따라 생성하고 링크를 추가할 예정입니다.
-
-## 13. 참고 자료
-
-- [Kubernetes 공식 문서](https://kubernetes.io/docs/)
-- [Kubebuilder 공식 문서](https://book.kubebuilder.io/)
-- [controller-runtime](https://github.com/kubernetes-sigs/controller-runtime)
-- [kind 공식 문서](https://kind.sigs.k8s.io/)
